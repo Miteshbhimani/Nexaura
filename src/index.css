@@ -1,0 +1,479 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Component language adapted from Tailgrids Saasly: centred hero, card grids, FAQ and CTA band.
+   Palette and copy remain original to Nexaura; no SaaS pricing, testimonials or client logos. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-input: var(--input);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --font-sans: var(--font-sans-family);
+  --font-mono: var(--font-mono-family);
+  --font-serif: var(--font-serif-family);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --shadow-color: var(--shadow-color-value);
+  --shadow-blur: var(--shadow-blur-value);
+  --shadow-spread: var(--shadow-spread-value);
+}
+
+:root {
+  /* Nexaura catalogue palette: warm paper, ink, deep green. */
+  --background: #f5f3ed;
+  --foreground: #17201e;
+  --card: #fbfaf6;
+  --card-foreground: #17201e;
+  --popover: #fbfaf6;
+  --popover-foreground: #17201e;
+  --primary: #205645;
+  --primary-foreground: #ffffff;
+  --secondary: #1b4a3b;
+  --secondary-foreground: #ffffff;
+  --muted: #ece9df;
+  --muted-foreground: #5b645f;
+  --accent: #2f6b57;
+  --accent-foreground: #ffffff;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: #dad5c7;
+  --input: #cbc5b5;
+  --ring: #205645;
+  --chart-1: #205645;
+  --chart-2: #b4552d;
+  --chart-3: #7c8aa5;
+  --chart-4: #c9a227;
+  --chart-5: #5b645f;
+  --radius: 0.5rem;
+  --spacing: 0.25rem;
+  --letter-spacing: 0em;
+  --font-sans-family: 'Geist Variable', Geist, 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono-family: Menlo, Monaco, 'Cascadia Code', Consolas, monospace;
+  --font-serif-family: Georgia, serif;
+  --shadow-color-value: #17201e;
+  --shadow-blur-value: 0px;
+  --shadow-spread-value: -50px;
+  --shelf: #e8e3d7;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #0b1220;
+  --foreground: #e2e8f0;
+  --card: #131c2e;
+  --card-foreground: #e2e8f0;
+  --popover: #131c2e;
+  --popover-foreground: #e2e8f0;
+  --primary: #7c74f5;
+  --primary-foreground: #ffffff;
+  --secondary: #000e39;
+  --secondary-foreground: #ffffff;
+  --muted: #181818;
+  --muted-foreground: #a1a1aa;
+  --accent: #0d7f8c;
+  --accent-foreground: #ffffff;
+  --destructive: #ff6c35;
+  --destructive-foreground: #ffffff;
+  --border: #26272e;
+  --input: #162151;
+  --ring: #2e6aff;
+  --chart-1: #2e67ff;
+  --chart-2: #00cdcc;
+  --chart-3: #f9ff40;
+  --chart-4: #00eeba;
+  --chart-5: #ff2822;
+  --shelf: #26272e;
+  color-scheme: dark;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans-family);
+    font-size: 16px;
+    line-height: 1.55;
+    letter-spacing: var(--letter-spacing);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .site-container {
+    width: 100%;
+    max-width: 1240px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .site-container {
+      padding-inline: 2rem;
+    }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-family: var(--font-mono-family);
+  }
+
+  .eyebrow::before {
+    content: '';
+    flex: none;
+    width: 0.4rem;
+    height: 0.4rem;
+    transform: rotate(45deg);
+    background: var(--accent);
+  }
+
+  /* Mono micro-label used for technical annotations. */
+  .mono-label {
+    font-family: var(--font-mono-family);
+    font-size: 0.625rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  /* Corner brackets that frame a panel like a technical drawing. */
+  .tech-frame {
+    --frame-inset: 9px;
+    --frame-size: 14px;
+    --frame-opacity: 0.45;
+    position: relative;
+  }
+
+  .tech-frame::before,
+  .tech-frame::after {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    width: var(--frame-size);
+    height: var(--frame-size);
+    pointer-events: none;
+    opacity: var(--frame-opacity);
+  }
+
+  .tech-frame::before {
+    top: var(--frame-inset);
+    left: var(--frame-inset);
+    border-top: 1.5px solid var(--accent);
+    border-left: 1.5px solid var(--accent);
+  }
+
+  .tech-frame::after {
+    right: var(--frame-inset);
+    bottom: var(--frame-inset);
+    border-right: 1.5px solid var(--accent);
+    border-bottom: 1.5px solid var(--accent);
+  }
+
+  .tech-frame-sm {
+    --frame-inset: 6px;
+    --frame-size: 10px;
+    --frame-opacity: 0.35;
+  }
+
+  /* Ruler tick strips for hero and panel edges. */
+  .tick-rule {
+    height: 6px;
+    background-image: repeating-linear-gradient(
+      to right,
+      rgba(11, 37, 69, 0.18) 0 1px,
+      transparent 1px 10px
+    );
+  }
+
+  .tick-rule-light {
+    height: 6px;
+    background-image: repeating-linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.28) 0 1px,
+      transparent 1px 14px
+    );
+  }
+
+  .rule {
+    height: 1px;
+    background: var(--border);
+    border: 0;
+  }
+
+  .catalogue-tile {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+
+  .photo-tile {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: linear-gradient(180deg, #efece3 0%, #f7f5ef 100%);
+    border: 1px solid #e0dccf;
+    border-radius: calc(var(--radius) * 0.6);
+  }
+
+  .sky-hero {
+    background:
+      radial-gradient(60rem 18rem at 12% 22%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
+      radial-gradient(48rem 16rem at 86% 12%, rgba(47, 107, 87, 0.08) 0%, rgba(47, 107, 87, 0) 72%),
+      linear-gradient(180deg, #efece2 0%, #f5f3ed 62%, #fbfaf6 100%);
+  }
+
+  /* Editorial display scale for catalogue-style headings. */
+  .display-title {
+    font-size: clamp(2.25rem, 5vw, 4.25rem);
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  .display-section {
+    font-size: clamp(1.75rem, 3vw, 2.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  .surface-paper {
+    background-color: var(--background);
+  }
+
+  .surface-ink {
+    background-color: var(--foreground);
+    color: var(--background);
+  }
+
+  .spec-value {
+    font-variant-numeric: tabular-nums;
+    font-family: var(--font-mono-family);
+    letter-spacing: -0.01em;
+  }
+
+  .section-surface {
+    background-color: var(--muted);
+    background-image:
+      linear-gradient(to right, rgba(23, 32, 30, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(23, 32, 30, 0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .blueprint-grid {
+    background-image:
+      linear-gradient(to right, rgba(23, 32, 30, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(23, 32, 30, 0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  /* The rail keeps wheel/trackpad and button scrolling, but hides its scrollbar. */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  @keyframes nexaura-ken-burns {
+    0% {
+      transform: scale(1) translate3d(0, 0, 0);
+    }
+    50% {
+      transform: scale(1.09) translate3d(-1.5%, -1%, 0);
+    }
+    100% {
+      transform: scale(1.02) translate3d(1%, 0.5%, 0);
+    }
+  }
+
+  @keyframes nexaura-flow-dash {
+    0% {
+      stroke-dashoffset: 260;
+    }
+    100% {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes nexaura-spray-pulse {
+    0%,
+    100% {
+      opacity: 0.25;
+      transform: scale(0.96);
+    }
+    50% {
+      opacity: 0.6;
+      transform: scale(1.06);
+    }
+  }
+
+  @keyframes nexaura-marquee {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .animate-nexaura-ken-burns {
+    animation: nexaura-ken-burns 14s ease-in-out infinite;
+  }
+
+  .animate-nexaura-flow-dash {
+    animation: nexaura-flow-dash 9s linear infinite;
+  }
+
+  .animate-nexaura-spray-pulse {
+    animation: nexaura-spray-pulse 6s ease-in-out infinite;
+  }
+
+  .animate-nexaura-marquee {
+    animation: nexaura-marquee 26s linear infinite;
+  }
+
+  @keyframes nexaura-rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .animate-nexaura-rise {
+    animation: nexaura-rise 0.45s ease-out both;
+  }
+
+  @keyframes nexaura-menu-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .animate-nexaura-menu {
+    animation: nexaura-menu-in 0.2s ease-out both;
+  }
+
+  @keyframes nexaura-route-flow {
+    to {
+      stroke-dashoffset: -10;
+    }
+  }
+
+  @keyframes nexaura-beacon {
+    0% {
+      transform: scale(0.4);
+      opacity: 0.55;
+    }
+    80%,
+    100% {
+      transform: scale(2.6);
+      opacity: 0;
+    }
+  }
+
+  .animate-nexaura-route-flow {
+    animation: nexaura-route-flow 7s linear infinite;
+  }
+
+  .animate-nexaura-beacon {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: nexaura-beacon 3.2s ease-out infinite;
+  }
+
+  .group:hover .animate-nexaura-marquee,
+  .group:focus-within .animate-nexaura-marquee {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

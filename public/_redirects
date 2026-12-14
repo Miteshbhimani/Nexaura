@@ -1,0 +1,2 @@
+# Existing files (pages, assets, PDF) are served first. Anything else is a real 404.
+/*  /404.html  404

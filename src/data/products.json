@@ -1,0 +1,847 @@
+[
+  {
+    "slug": "com-green",
+    "name": "Light Duty Suction Hose",
+    "category": "pvc-suction-hose",
+    "sourcePage": 3,
+    "image": "/images/catalogue/com-green.webp",
+    "variants": [
+      {
+        "sizeMm": 20,
+        "lengthM": 30,
+        "weightKg": [
+          5.2,
+          5.5
+        ]
+      },
+      {
+        "sizeMm": 25,
+        "lengthM": 30,
+        "weightKg": [
+          7.2,
+          7.5
+        ]
+      },
+      {
+        "sizeMm": 32,
+        "lengthM": 30,
+        "weightKg": [
+          9.5,
+          10.0
+        ]
+      },
+      {
+        "sizeMm": 38,
+        "lengthM": 30,
+        "weightKg": [
+          11.5,
+          12.0
+        ]
+      },
+      {
+        "sizeMm": 44,
+        "lengthM": 30,
+        "weightKg": [
+          16.0,
+          17.0
+        ]
+      },
+      {
+        "sizeMm": 50,
+        "lengthM": 30,
+        "weightKg": [
+          19.0,
+          20.0
+        ]
+      },
+      {
+        "sizeMm": 60,
+        "lengthM": 30,
+        "weightKg": [
+          25.0,
+          26.0
+        ]
+      },
+      {
+        "sizeMm": 65,
+        "lengthM": 30,
+        "weightKg": [
+          29.0,
+          30.0
+        ]
+      },
+      {
+        "sizeMm": 75,
+        "lengthM": 30,
+        "weightKg": [
+          38.0,
+          40.0
+        ]
+      },
+      {
+        "sizeMm": 90,
+        "lengthM": 30,
+        "weightKg": [
+          49.0,
+          51.0
+        ]
+      },
+      {
+        "sizeMm": 100,
+        "lengthM": 30,
+        "weightKg": [
+          67.0,
+          71.0
+        ]
+      },
+      {
+        "sizeMm": 110,
+        "lengthM": 30,
+        "weightKg": [
+          78.0,
+          81.0
+        ]
+      },
+      {
+        "sizeMm": 125,
+        "lengthM": 30,
+        "weightKg": [
+          110.0,
+          115.0
+        ]
+      },
+      {
+        "sizeMm": 140,
+        "lengthM": 30,
+        "weightKg": [
+          135.0,
+          140.0
+        ]
+      },
+      {
+        "sizeMm": 150,
+        "lengthM": 30,
+        "weightKg": [
+          170.0,
+          180.0
+        ]
+      },
+      {
+        "sizeMm": 150,
+        "lengthM": 15,
+        "weightKg": [
+          80.0,
+          90.0
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "b-super-blue",
+    "name": "Medium Duty Suction Hose",
+    "category": "pvc-suction-hose",
+    "sourcePage": 5,
+    "image": "/images/catalogue/b-super-blue.webp",
+    "variants": [
+      {
+        "sizeMm": 20,
+        "lengthM": 30,
+        "weightKg": [
+          6.0,
+          6.5
+        ]
+      },
+      {
+        "sizeMm": 25,
+        "lengthM": 30,
+        "weightKg": [
+          8.0,
+          8.5
+        ]
+      },
+      {
+        "sizeMm": 32,
+        "lengthM": 30,
+        "weightKg": [
+          11.0,
+          12.0
+        ]
+      },
+      {
+        "sizeMm": 38,
+        "lengthM": 30,
+        "weightKg": [
+          13.0,
+          14.0
+        ]
+      },
+      {
+        "sizeMm": 44,
+        "lengthM": 30,
+        "weightKg": [
+          17.0,
+          18.0
+        ]
+      },
+      {
+        "sizeMm": 50,
+        "lengthM": 30,
+        "weightKg": [
+          22.0,
+          23.0
+        ]
+      },
+      {
+        "sizeMm": 60,
+        "lengthM": 30,
+        "weightKg": [
+          27.0,
+          28.0
+        ]
+      },
+      {
+        "sizeMm": 65,
+        "lengthM": 30,
+        "weightKg": [
+          32.0,
+          33.0
+        ]
+      },
+      {
+        "sizeMm": 75,
+        "lengthM": 30,
+        "weightKg": [
+          42.0,
+          44.0
+        ]
+      },
+      {
+        "sizeMm": 90,
+        "lengthM": 30,
+        "weightKg": [
+          52.0,
+          54.0
+        ]
+      },
+      {
+        "sizeMm": 100,
+        "lengthM": 30,
+        "weightKg": [
+          72.0,
+          74.0
+        ]
+      },
+      {
+        "sizeMm": 110,
+        "lengthM": 30,
+        "weightKg": [
+          85.0,
+          89.0
+        ]
+      },
+      {
+        "sizeMm": 125,
+        "lengthM": 30,
+        "weightKg": [
+          115.0,
+          120.0
+        ]
+      },
+      {
+        "sizeMm": 140,
+        "lengthM": 30,
+        "weightKg": [
+          140.0,
+          145.0
+        ]
+      },
+      {
+        "sizeMm": 150,
+        "lengthM": 30,
+        "weightKg": [
+          170.0,
+          180.0
+        ]
+      },
+      {
+        "sizeMm": 150,
+        "lengthM": 15,
+        "weightKg": [
+          90.0,
+          100.0
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a-super-pink",
+    "name": "Heavy Duty Suction Hose",
+    "category": "pvc-suction-hose",
+    "sourcePage": 6,
+    "image": "/images/catalogue/a-super-pink.webp",
+    "variants": [
+      {
+        "sizeMm": 20,
+        "lengthM": 30,
+        "weightKg": [
+          7.5,
+          8.0
+        ]
+      },
+      {
+        "sizeMm": 25,
+        "lengthM": 30,
+        "weightKg": [
+          9.0,
+          9.5
+        ]
+      },
+      {
+        "sizeMm": 32,
+        "lengthM": 30,
+        "weightKg": [
+          12.5,
+          13.5
+        ]
+      },
+      {
+        "sizeMm": 38,
+        "lengthM": 30,
+        "weightKg": [
+          14.0,
+          15.0
+        ]
+      },
+      {
+        "sizeMm": 44,
+        "lengthM": 30,
+        "weightKg": [
+          20.0,
+          21.0
+        ]
+      },
+      {
+        "sizeMm": 50,
+        "lengthM": 30,
+        "weightKg": [
+          24.0,
+          25.0
+        ]
+      },
+      {
+        "sizeMm": 60,
+        "lengthM": 30,
+        "weightKg": [
+          27.0,
+          28.0
+        ]
+      },
+      {
+        "sizeMm": 65,
+        "lengthM": 30,
+        "weightKg": [
+          33.0,
+          35.0
+        ]
+      },
+      {
+        "sizeMm": 75,
+        "lengthM": 30,
+        "weightKg": [
+          44.0,
+          46.0
+        ]
+      },
+      {
+        "sizeMm": 90,
+        "lengthM": 30,
+        "weightKg": [
+          54.0,
+          56.0
+        ]
+      },
+      {
+        "sizeMm": 100,
+        "lengthM": 30,
+        "weightKg": [
+          74.0,
+          76.0
+        ]
+      },
+      {
+        "sizeMm": 110,
+        "lengthM": 30,
+        "weightKg": [
+          87.0,
+          90.0
+        ]
+      },
+      {
+        "sizeMm": 125,
+        "lengthM": 30,
+        "weightKg": [
+          115.0,
+          120.0
+        ]
+      },
+      {
+        "sizeMm": 140,
+        "lengthM": 30,
+        "weightKg": [
+          140.0,
+          145.0
+        ]
+      },
+      {
+        "sizeMm": 150,
+        "lengthM": 30,
+        "weightKg": [
+          170.0,
+          180.0
+        ]
+      },
+      {
+        "sizeMm": 150,
+        "lengthM": 15,
+        "weightKg": [
+          90.0,
+          100.0
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pvc-braided-hose-pipe",
+    "name": "PVC Braided Hose Pipe",
+    "category": "pvc-hoses-and-pipes",
+    "sourcePage": 9,
+    "image": "/images/catalogue/pvc-braided-hose-pipe.webp",
+    "colors": [
+      "Green",
+      "Pink",
+      "Light Green",
+      "Yellow"
+    ],
+    "variants": [
+      {
+        "sizeInch": "1/2",
+        "lengthM": 30,
+        "weightKg": [
+          3.5,
+          4.0
+        ]
+      },
+      {
+        "sizeInch": "3/4",
+        "lengthM": 30,
+        "weightKg": [
+          5.3,
+          5.6
+        ]
+      },
+      {
+        "sizeInch": "1",
+        "lengthM": 30,
+        "weightKg": [
+          7.5,
+          8.1
+        ]
+      },
+      {
+        "sizeInch": "1-1/4",
+        "lengthM": 30,
+        "weightKg": [
+          12.0,
+          13.0
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pvc-heavy-duty-construction-hose",
+    "name": "PVC Heavy Duty Construction Hose",
+    "category": "pvc-hoses-and-pipes",
+    "sourcePage": 9,
+    "image": "/images/catalogue/pvc-heavy-duty-construction-hose.webp",
+    "colors": [
+      "Blue",
+      "Yellow"
+    ],
+    "variants": [
+      {
+        "sizeInch": "3/4",
+        "lengthM": 30,
+        "weightKg": [
+          8.6,
+          9.0
+        ]
+      },
+      {
+        "sizeInch": "1",
+        "lengthM": 30,
+        "weightKg": [
+          12.0,
+          12.5
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pvc-color-transparent-garden-pipe",
+    "name": "PVC Color Transparent Garden Pipe",
+    "category": "pvc-hoses-and-pipes",
+    "sourcePage": 10,
+    "image": "/images/catalogue/pvc-color-transparent-garden-pipe.webp",
+    "colors": [
+      "Green",
+      "Pink",
+      "Yellow",
+      "Orange"
+    ],
+    "variants": [
+      {
+        "sizeInch": "1/2",
+        "lengthM": 30,
+        "weightKg": [
+          3.5,
+          4.0
+        ]
+      },
+      {
+        "sizeInch": "3/4",
+        "lengthM": 30,
+        "weightKg": [
+          5.3,
+          5.6
+        ]
+      },
+      {
+        "sizeInch": "1",
+        "lengthM": 30,
+        "weightKg": [
+          7.5,
+          8.1
+        ]
+      },
+      {
+        "sizeInch": "1-1/4",
+        "lengthM": 30,
+        "weightKg": [
+          11.5,
+          12.5
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pvc-color-petrol-pipe",
+    "name": "PVC Color Petrol Pipe",
+    "category": "pvc-hoses-and-pipes",
+    "sourcePage": 10,
+    "image": "/images/catalogue/pvc-color-petrol-pipe.webp",
+    "colors": [
+      "Green",
+      "Pink",
+      "Yellow",
+      "Orange"
+    ],
+    "variants": [
+      {
+        "sizeInch": "1/2",
+        "lengthM": 30,
+        "weightKg": [
+          3.5,
+          4.0
+        ]
+      },
+      {
+        "sizeInch": "3/4",
+        "lengthM": 30,
+        "weightKg": [
+          5.3,
+          5.6
+        ]
+      },
+      {
+        "sizeInch": "1",
+        "lengthM": 30,
+        "weightKg": [
+          7.5,
+          8.1
+        ]
+      },
+      {
+        "sizeInch": "1-1/4",
+        "lengthM": 30,
+        "weightKg": [
+          11.5,
+          12.5
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rigid-pvc-fittings-elbow",
+    "name": "Elbow",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-elbow.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-tee",
+    "name": "Tee",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-coupler",
+    "name": "Coupler",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-coupler.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-plain-end-cap",
+    "name": "Plain End Cap",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-plain-end-cap.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-reducer-coupler",
+    "name": "Reducer Coupler",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-reducer-coupler.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-nahani-trap",
+    "name": "Nahani Trap",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-nahani-trap.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-vent-cowl",
+    "name": "Vent Cowl",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-vent-cowl.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-p-trap",
+    "name": "P Trap",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-p-trap.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-s-trap",
+    "name": "S Trap",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-s-trap.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "rigid-pvc-fittings-q-trap",
+    "name": "Q Trap",
+    "category": "rigid-pvc-fittings",
+    "sourcePage": 12,
+    "image": "/images/catalogue/rigid-pvc-fittings-q-trap.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-bend-87-5",
+    "name": "Bend 87.5°",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-bend-87-5.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-door-bend-87-5",
+    "name": "Door Bend 87.5°",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-door-bend-87-5.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-single-tee",
+    "name": "Single Tee",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-single-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-door-tee",
+    "name": "Door Tee",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-door-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-coupler",
+    "name": "Coupler",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-coupler.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-shoe-bend-45",
+    "name": "Shoe Bend 45°",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-shoe-bend-45.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-single-y",
+    "name": "Single Y",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-single-y.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-single-y-with-door",
+    "name": "Single Y with Door",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-single-y-with-door.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-reducer",
+    "name": "Reducer",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-reducer.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-selffit-cross-tee",
+    "name": "Cross Tee",
+    "category": "swr-selffit",
+    "sourcePage": 13,
+    "image": "/images/catalogue/swr-selffit-cross-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-bend-87-5",
+    "name": "Bend 87.5°",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-bend-87-5.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-door-bend-87-5",
+    "name": "Door Bend 87.5°",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-door-bend-87-5.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-single-tee",
+    "name": "Single Tee",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-single-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-door-tee",
+    "name": "Door Tee",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-door-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-coupler",
+    "name": "Coupler",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-coupler.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-shoe-bend-45",
+    "name": "Shoe Bend 45°",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-shoe-bend-45.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-single-y",
+    "name": "Single Y",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-single-y.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-single-y-with-door",
+    "name": "Single Y with Door",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-single-y-with-door.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-reducer",
+    "name": "Reducer",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-reducer.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-cross-tee",
+    "name": "Cross Tee",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-cross-tee.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-swr-ring",
+    "name": "SWR Ring",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-swr-ring.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "swr-ringfit-door-cap",
+    "name": "Door Cap",
+    "category": "swr-ringfit",
+    "sourcePage": 14,
+    "image": "/images/catalogue/swr-ringfit-door-cap.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  },
+  {
+    "slug": "hdpe-pipe",
+    "name": "HDPE Pipe",
+    "category": "hdpe-pipes",
+    "sourcePage": 15,
+    "image": "/images/catalogue/hdpe-pipe.webp",
+    "specificationStatus": "refer-to-catalogue-page"
+  }
+]
