@@ -63,7 +63,7 @@ function Header() {
       </div>
       <div className="site-container flex min-h-16 items-center justify-between gap-4 md:grid md:grid-cols-[auto_1fr_auto]">
         <Link to="/" className="flex items-center gap-2.5" aria-label="Nexaura Polyplast home">
-          <img src="/images/catalogue/nexaura-logo.webp" alt="" width={38} height={26} className="h-8 w-auto" />
+          <img src="/images/catalogue/nexaura-logo.webp" alt="" width={32} height={32} className="h-8 w-8" />
           <span className="text-sm font-semibold tracking-tight sm:text-base">Nexaura Polyplast</span>
         </Link>
 
@@ -183,7 +183,7 @@ function Footer() {
         <div className="grid gap-10 md:grid-cols-[minmax(0,1.4fr)_repeat(3,minmax(0,1fr))]">
           <div>
             <Link to="/" className="flex items-center gap-2.5" aria-label="Nexaura Polyplast home">
-              <img src="/images/catalogue/nexaura-logo.webp" alt="" width={120} height={82} className="h-11 w-auto" />
+              <img src="/images/catalogue/nexaura-logo.webp" alt="" width={44} height={44} className="h-11 w-11" />
               <span className="text-base font-semibold">Nexaura Polyplast</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm text-[var(--color-muted-foreground)]">
