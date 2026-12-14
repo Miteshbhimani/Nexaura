@@ -64,15 +64,13 @@ Run `npm test` after a build to include the built-output checks (they are skippe
 ## Automatic enquiry email (EmailJS)
 
 1. Create a free account at <https://www.emailjs.com> and add a Gmail service connected to `nexaurapolyplast66@gmail.com`.
-2. Create an email template with **To** set to `{{to_email}}` (or the Gmail address directly) and **Subject** set to `{{subject}}`.
-3. Put this in the template body so all fields arrive in one message:
+2. Create an email template with **To** set to `{{to_email}}` (or the Gmail address directly), **Subject** set to `{{subject}}`, and **Reply-To** set to `{{email}}`.
+3. Paste the prepared template into the template body:
+   - HTML: `docs/emailjs-template.html`
+   - Plain text: `docs/emailjs-template.txt`
 
-   ```text
-   {{message}}
-   ```
-
-   Optionally use the individual variables `{{product}}`, `{{size}}`, `{{quantity}}`, `{{name}}`, `{{company}}`, `{{phone}}`, `{{email}}`, `{{location}}` and `{{requirements}}`.
-4. Copy `.env.example` to `.env` and fill in `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID` and `VITE_EMAILJS_PUBLIC_KEY`.
+   It uses the variables `{{product}}`, `{{size}}`, `{{quantity}}`, `{{name}}`, `{{company}}`, `{{phone}}`, `{{email}}`, `{{location}}` and `{{requirements}}` (plus `{{to_email}}`, `{{subject}}` and `{{message}}`).
+4. Copy `.env.example` to `.env` and fill in `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID` and `VITE_EMAILJS_PUBLIC_KEY`. `.env` is git-ignored; add the same variables to your host's environment settings for deployments.
 5. Restart the dev server (or redeploy) so Vite picks up the new variables.
 
 Without those variables the form falls back to the `mailto:` draft flow. After a successful EmailJS response the page shows “Enquiry sent.” — no success state is shown when sending fails.

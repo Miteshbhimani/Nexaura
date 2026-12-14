@@ -1,0 +1,19 @@
+New quotation request - Nexaura Polyplast
+
+Product: {{product}}
+Size / variant: {{size}}
+Quantity: {{quantity}}
+
+Name: {{name}}
+Company: {{company}}
+Phone: {{phone}}
+Email: {{email}}
+Location: {{location}}
+
+Additional requirements:
+{{requirements}}
+
+---
+Nexaura Polyplast - Rajkot, Gujarat
++91 72019 36066 / +91 99251 27259
+nexaurapolyplast66@gmail.com
