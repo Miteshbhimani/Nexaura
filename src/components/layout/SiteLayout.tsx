@@ -98,12 +98,14 @@ function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 md:flex">
-          <a
-            href={company.emailHref}
-            className="inline-flex min-h-10 items-center rounded-md border border-[var(--border)] px-4 text-sm font-medium transition-colors hover:bg-[var(--muted)]"
-          >
-            Email us
-          </a>
+          {!onContactPage && (
+            <Link
+              to="/contact"
+              className="inline-flex min-h-10 items-center rounded-md border border-[var(--border)] px-4 text-sm font-medium transition-colors hover:bg-[var(--muted)]"
+            >
+              Email us
+            </Link>
+          )}
           {!onContactPage && (
             <Link
               to="/contact?intent=quote"
