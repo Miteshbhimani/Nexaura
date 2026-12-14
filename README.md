@@ -73,7 +73,7 @@ Run `npm test` after a build to include the built-output checks (they are skippe
 4. Copy `.env.example` to `.env` and fill in `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID` and `VITE_EMAILJS_PUBLIC_KEY`. `.env` is git-ignored; add the same variables to your host's environment settings for deployments.
 5. Restart the dev server (or redeploy) so Vite picks up the new variables.
 
-Without those variables the form falls back to the `mailto:` draft flow. After a successful EmailJS response the page shows “Enquiry sent.” — no success state is shown when sending fails.
+Without those variables the form cannot send and shows an error with the direct phone and email contacts. After a successful EmailJS response the page shows “Enquiry sent.”; a failed send keeps the buyer's input and shows the same contact options.
 
 ## Catalogue sourcing rules used on the site
 

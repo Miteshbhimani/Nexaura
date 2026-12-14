@@ -102,18 +102,19 @@ describe('product → variant → contact → submission', () => {
     view.unmount();
   });
 
-  it('includes the specification in the fallback email draft when EmailJS is not configured', async () => {
-    const size = '150 mm, 30 m coil';
-    const { user, view } = await openQuote('com-green', size);
+  it('reports an error instead of opening an email draft when EmailJS is not configured', async () => {
+    vi.stubEnv('VITE_EMAILJS_SERVICE_ID', '');
+    vi.stubEnv('VITE_EMAILJS_TEMPLATE_ID', '');
+    vi.stubEnv('VITE_EMAILJS_PUBLIC_KEY', '');
+    const { user, view } = await openQuote('com-green', '150 mm, 30 m coil');
 
     await user.type(screen.getByLabelText('Quantity'), '2 coils');
     await user.type(screen.getByLabelText('Name'), 'Test Buyer');
     await user.type(screen.getByLabelText('Phone'), '+91 90000 00000');
-    await user.click(screen.getByRole('button', { name: /prepare enquiry email/i }));
+    await user.click(screen.getByRole('button', { name: /send enquiry email/i }));
 
-    const link = await screen.findByRole('link', { name: /open email app/i });
-    const decoded = decodeURIComponent((link.getAttribute('href') ?? '').replace(/^mailto:/, ''));
-    expect(decoded).toContain(size);
+    expect(await screen.findByText(/could not send your enquiry/i)).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /open email app/i })).not.toBeInTheDocument();
     expect(sendMock).not.toHaveBeenCalled();
     view.unmount();
   });
@@ -129,10 +130,8 @@ describe('product → variant → contact → submission', () => {
     await user.type(screen.getByLabelText('Phone'), '+91 90000 00000');
     await user.click(screen.getByRole('button', { name: /send enquiry/i }));
 
-    expect(await screen.findByText(/Automatic sending failed/i)).toBeInTheDocument();
-    const link = await screen.findByRole('link', { name: /open email app/i });
-    const decoded = decodeURIComponent((link.getAttribute('href') ?? '').replace(/^mailto:/, ''));
-    expect(decoded).toContain(size);
+    expect(await screen.findByText(/could not send your enquiry/i)).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /open email app/i })).not.toBeInTheDocument();
     expect(screen.getByLabelText('Name')).toHaveValue('Test Buyer');
     expect(screen.getByLabelText('Quantity')).toHaveValue('2 coils');
     view.unmount();

@@ -2,7 +2,6 @@ import { useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import {
   AlertCircle,
-  ArrowRight,
   Check,
   ClipboardList,
   ExternalLink,
@@ -22,7 +21,6 @@ import { Textarea } from '@/components/ui/textarea';
 import { categories, company, getProduct, products, variantLabel } from '@/data/catalogue';
 import { deliverEnquiry, getEmailConfig } from '@/lib/email';
 import {
-  buildEnquiryMailto,
   emptyEnquiryForm,
   enquiryEmailParams,
   firstInvalidField,
@@ -43,13 +41,10 @@ export function ContactPage() {
   const [values, setValues] = useState<EnquiryFormValues>(emptyEnquiryForm);
   const [touched, setTouched] = useState<Set<EnquiryField>>(() => new Set());
   const [errors, setErrors] = useState<EnquiryErrors>({});
-  const [draft, setDraft] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
   const [status, setStatus] = useState<SendStatus>('idle');
   const formRef = useRef<HTMLFormElement>(null);
 
   const config = getEmailConfig();
-  const emailConfigured = Boolean(config);
 
   // Incoming product/size links are applied after hydration. Fields the buyer has
   // already edited keep their edits, so navigation never overwrites them.
@@ -90,7 +85,6 @@ export function ContactPage() {
         : { ...current, [field]: value },
     );
     setErrors((current) => ({ ...current, [field]: undefined }));
-    setDraft(null);
     setStatus('idle');
   };
 
@@ -100,8 +94,6 @@ export function ContactPage() {
 
     const nextErrors = validateEnquiry(effectiveValues);
     setErrors(nextErrors);
-    setDraft(null);
-    setCopied(false);
 
     if (Object.keys(nextErrors).length > 0) {
       setStatus('idle');
@@ -119,11 +111,9 @@ export function ContactPage() {
     }
 
     const enquiry = normalizeEnquiry(effectiveValues, selectedProduct?.name);
-    const mailto = buildEnquiryMailto(enquiry);
 
-    /* Without EmailJS credentials the form still prepares a mailto draft. */
     if (!config) {
-      setDraft(mailto);
+      setStatus('error');
       return;
     }
 
@@ -133,7 +123,6 @@ export function ContactPage() {
       setStatus('sent');
     } catch {
       setStatus('error');
-      setDraft(mailto);
     }
   };
 
@@ -143,11 +132,8 @@ export function ContactPage() {
         eyebrow="Contact"
         title="Request a quote"
         backgroundImage="/images/catalogue/green-super.webp"
-        description={
-          emailConfigured
-            ? 'Tell us what you need and send it directly to our team. We will follow up with you.'
-            : 'Tell us what you need. We will create a draft email ready for you to send from your inbox.'
-        }
+        description="Tell us what you need and send it directly to our team. We will follow up with you."
+
       />
 
       <section className="section-surface py-8 md:py-12" aria-label="Enquiry form">
@@ -328,13 +314,9 @@ export function ContactPage() {
                 <>
                   <Loader2 aria-hidden="true" className="h-4 w-4 animate-spin" /> Sending…
                 </>
-              ) : emailConfigured ? (
-                <>
-                  Send enquiry <Send aria-hidden="true" className="h-4 w-4" />
-                </>
               ) : (
                 <>
-                  Prepare enquiry email <ArrowRight aria-hidden="true" className="h-4 w-4" />
+                  Send enquiry email <Send aria-hidden="true" className="h-4 w-4" />
                 </>
               )}
             </Button>
@@ -357,43 +339,19 @@ export function ContactPage() {
               <div role="alert" className="flex items-start gap-3 rounded-xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900">
                 <AlertCircle aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0" />
                 <p>
-                  Automatic sending failed. Use the email draft below or call us directly.
+                  We could not send your enquiry. Please try again, or contact us at{' '}
+                  <a href={company.phones[0].href} className="font-semibold underline">
+                    {company.phones[0].label}
+                  </a>{' '}
+                  or{' '}
+                  <a href={company.emailHref} className="font-semibold underline">
+                    {company.email}
+                  </a>
+                  .
                 </p>
               </div>
             )}
 
-            {draft && (
-              <div role="status" className="rounded-xl border border-[var(--primary)]/30 bg-[var(--card)] p-6 shadow-sm">
-                <p className="flex items-center gap-2 font-semibold">
-                  <Check aria-hidden="true" className="h-5 w-5 text-[var(--primary)]" /> Your enquiry is ready.
-                </p>
-                <p className="mt-2 text-sm text-[var(--color-muted-foreground)]">
-                  Open your email app to review and send it. No message has been sent yet.
-                </p>
-                <div className="mt-5 flex flex-wrap gap-3">
-                  <a
-                    href={draft}
-                    className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[var(--primary)] px-5 text-sm font-semibold text-white"
-                  >
-                    <Mail aria-hidden="true" className="h-4 w-4" /> Open email app
-                  </a>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    onClick={async () => {
-                      try {
-                        await navigator.clipboard.writeText(decodeURIComponent(draft.replace(/^mailto:/, '').replace(/\+/g, ' ')));
-                        setCopied(true);
-                      } catch {
-                        setCopied(false);
-                      }
-                    }}
-                  >
-                    {copied ? 'Copied' : 'Copy enquiry draft'}
-                  </Button>
-                </div>
-              </div>
-            )}
           </form>
 
           <aside className="space-y-6">

@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import {
-  buildEnquiryMailto,
   enquiryBodyLines,
   enquiryEmailParams,
   enquirySubject,
@@ -65,8 +64,6 @@ describe('normalized enquiry', () => {
       expect(params.size).toBe(enquiry.specification);
       expect(params.subject).toContain(enquiry.specification);
       expect(params.message).toContain(enquiry.specification);
-      const mailto = decodeURIComponent(buildEnquiryMailto(enquiry).replace(/^mailto:/, ''));
-      expect(mailto).toContain(enquiry.specification);
     }
   });
 });
